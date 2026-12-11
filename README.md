@@ -20,6 +20,7 @@ The project provides separate workflows for **Candidates, Recruiters and Admins*
 - Application history
 - Application status tracking
 
+
 ### Recruiter
 - Recruiter registration and login
 - Company profile management
