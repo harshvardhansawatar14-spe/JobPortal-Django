@@ -9,6 +9,7 @@ venv/
 .venv/
 env/
 
+
 # Django secrets
 .env
 .env.*
